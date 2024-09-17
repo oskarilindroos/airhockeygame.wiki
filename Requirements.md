@@ -11,7 +11,7 @@ Assumptions and Dependencies - what assumptions are you making that could cause 
          Dependencies:
          
          
-    Technical requirements (Detailed technical stack description, languages, versions, etc.) (can be own page)
+Technical requirements (Detailed technical stack description, languages, versions, etc.) (can be own page)
         Frontend
             TypeScript v5.6
             HTML latest
@@ -26,7 +26,7 @@ Assumptions and Dependencies - what assumptions are you making that could cause 
             Database will be implemented if there is time.
         Hosting
             Frontend and Backend is hosted on Render.
-    Functional requirements (can be own page)
+Functional requirements (can be own page)
         Feature 1 / User Story 1
             Description
             Size (S, M, L, XL)
@@ -39,7 +39,7 @@ Assumptions and Dependencies - what assumptions are you making that could cause 
             Rough designs (if needed)
             Acceptance test - how to test that this implemented
             Link to issue or requirement
-    Non-functional requirements (can be own page)
+Non-functional requirements (can be own page)
         Game loads fast on browser.
         Smooth framerate.
         Gameplay is smooth.
@@ -47,5 +47,5 @@ Assumptions and Dependencies - what assumptions are you making that could cause 
         Game should work across different browsers.
         Game should work on mobile.
         Game should handle large number of simultaneous players.
-    Interfaces
+Interfaces
         The client connects to one backend endpoint to establish a websocket connection.
