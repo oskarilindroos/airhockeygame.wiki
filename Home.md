@@ -1,16 +1,16 @@
 Welcome to the airhockeygame wiki!
 * Project information
    * Project name
-* * Project description
-* * Team members
-* * Practices
+   * Project description
+   * Team members
+   * Practices
 * WoW (Ways of Working)
-* * [Example](https://www.swarmia.com/blog/agile-team-working-agreements/?utm_term=agile%20ways%20of%20working&utm_campaign=SRH-WA-EU-EN&utm_source=adwords&utm_medium=ppc&hsa_acc=6644081770&hsa_cam=16463390791&hsa_grp=134848023595&hsa_ad=585675515707&hsa_src=g&hsa_tgt=kwd-75153659113&hsa_kw=agile%20ways%20of%20working&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gclid=CjwKCAjwi8iXBhBeEiwAKbUofQNEcO3ou_dv2LQpc_-egTJ4F9wvYLPmbvowLJVOAoWoO0ZQZI-x0RoCvyIQAvD_BwE)
+   * [Example](https://www.swarmia.com/blog/agile-team-working-agreements/?utm_term=agile%20ways%20of%20working&utm_campaign=SRH-WA-EU-EN&utm_source=adwords&utm_medium=ppc&hsa_acc=6644081770&hsa_cam=16463390791&hsa_grp=134848023595&hsa_ad=585675515707&hsa_src=g&hsa_tgt=kwd-75153659113&hsa_kw=agile%20ways%20of%20working&hsa_mt=p&hsa_net=adwords&hsa_ver=3&gclid=CjwKCAjwi8iXBhBeEiwAKbUofQNEcO3ou_dv2LQpc_-egTJ4F9wvYLPmbvowLJVOAoWoO0ZQZI-x0RoCvyIQAvD_BwE)
 * DoD (Definition of Done)
-* * [Example](https://www.knowledgehut.com/tutorials/scrum-tutorial/definition-of-done)
+   * [Example](https://www.knowledgehut.com/tutorials/scrum-tutorial/definition-of-done)
 * Links to other pages:
-* * Requirements
-* * Scrum
-* * Design
-* * Testing
-* * Installation and Maintenance
+   * Requirements
+   * Scrum
+   * Design
+   * Testing
+   * Installation and Maintenance
