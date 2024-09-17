@@ -5,7 +5,7 @@ Project management is done using Github Projects.
 ## Link to the backlog
 [Backlog](https://github.com/users/oskarilindroos/projects/2/views/1)
 
-## Links to a sprint specific wiki page (There is roughly time for 7 two week sprints)
+## Links to a sprint specific wiki page
    * [Sprint 1](https://github.com/oskarilindroos/airhockeygame/wiki/Sprint-1)
    * Sprint 2
    * Sprint X
