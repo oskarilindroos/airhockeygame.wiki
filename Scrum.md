@@ -1,5 +1,6 @@
 # Scrum practices
 Sprints in this project are 1 week long. The project team will have a weekly sprint meeting on tuesdays. Sprint meetings will be held remotely on Teams.
+
 Project management is done using Github Projects.  
 
 Project manager for this project is Eero Savukoski.
