@@ -21,7 +21,7 @@ General information
             TypeScript v5.6
             Node.js v20.17.0
             Websocket v1.0.35
-            Docker
+            Docker v27.2.0
         Database
             Database will be implemented if there is time.
         Hosting
@@ -40,9 +40,9 @@ General information
             Acceptance test - how to test that this implemented
             Link to issue or requirement
     Non-functional requirements (can be own page)
-        Laws
-        Security
-        GDPR
-        Organisation
+        Game loads fast on browser.
+        Smooth framerate.
+        Gameplay is smooth.
+        Low delay on inputs.
     Interfaces
         The client connects to one backend endpoint to establish a websocket connection.
