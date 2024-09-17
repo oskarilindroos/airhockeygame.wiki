@@ -22,5 +22,5 @@ Development team is Janne Salovaara, Oskari Lindroos, Juuso Finne and Vertti Kes
 
 ## Links to a sprint specific wiki page
    * [Sprint 1](https://github.com/oskarilindroos/airhockeygame/wiki/Sprint-1)
-   * Sprint 2
+   * [Sprint 2](https://github.com/oskarilindroos/airhockeygame/wiki/Sprint-2-%E2%80%90-17.9.%E2%80%9024.9.2024)
    * Sprint X
