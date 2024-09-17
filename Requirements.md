@@ -3,7 +3,7 @@ General information
         We are building an air hockey browser game using websockets. The game is made for anyone willing play it.
         User Needs - explain the user needs for this software.
         
-        Assumptions and Dependencies - what assumptions are you making that could cause an error in your approach? Is the project reliant on any other factors that could affect the development of the software?
+Assumptions and Dependencies - what assumptions are you making that could cause an error in your approach? Is the project reliant on any other factors that could affect the development of the software?
         Possible problems during the project:
              Communication
              Using new unknown technologies
@@ -44,5 +44,8 @@ General information
         Smooth framerate.
         Gameplay is smooth.
         Low delay on inputs.
+        Game should work across different browsers.
+        Game should work on mobile.
+        Game should handle large number of simultaneous players.
     Interfaces
         The client connects to one backend endpoint to establish a websocket connection.
