@@ -3,7 +3,7 @@ A sprint in this project is 1 week long. The project team will have a weekly spr
 Project management is done using Github Projects.
 
 ## Link to the backlog
-[Backlog](https://github.com/users/oskarilindroos/projects/2/views/1)
+   * [Backlog](https://github.com/users/oskarilindroos/projects/2/views/1)
 
 ## Links to a sprint specific wiki page
    * [Sprint 1](https://github.com/oskarilindroos/airhockeygame/wiki/Sprint-1)
