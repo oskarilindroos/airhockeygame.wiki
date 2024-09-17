@@ -27,18 +27,9 @@ Technical requirements (Detailed technical stack description, languages, version
         Hosting
             Frontend and Backend is hosted on Render.
 Functional requirements (can be own page)
-        Feature 1 / User Story 1
-            Description
-            Size (S, M, L, XL)
-            Rough designs (if needed)
-            Acceptance test - how to test that this implemented
-            Link to issue or requirement
-        Feature X / User Story X
-            Description
-            Size (S, M, L, XL)
-            Rough designs (if needed)
-            Acceptance test - how to test that this implemented
-            Link to issue or requirement
+        Player is able to move the ice hockey puck using a mouse or finger on a touch device.
+        Player should be able to win the game by scoring 5 goals before the opponent or by having more points than the opponent when the 5 minute timer runs out.
+        
 Non-functional requirements (can be own page)
         Game loads fast on browser.
         Smooth framerate.
