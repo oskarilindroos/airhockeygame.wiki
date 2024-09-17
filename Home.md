@@ -1,6 +1,6 @@
 Welcome to the airhockeygame wiki!
 * Project information
-* * Project name
+** Project name
 * * Project description
 * * Team members
 * * Practices
