@@ -9,7 +9,8 @@ General information
              Using new unknown technologies
              No previous work experience with the project team.
          Dependencies:
-             
+         
+         
     Technical requirements (Detailed technical stack description, languages, versions, etc.) (can be own page)
         Frontend
             TypeScript v5.6
@@ -43,6 +44,5 @@ General information
         Security
         GDPR
         Organisation
-    Interfaces (can be own page)
-        APIs the application is connecting to
-        Applications connecting to this system
+    Interfaces
+        The client connects to one backend endpoint to establish a websocket connection.
