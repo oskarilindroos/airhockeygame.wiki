@@ -1,5 +1,5 @@
 # Scrum practices
-Sprints in this project are 1 week long. The project team will have a weekly sprint meeting on Tuesdays. Sprint meetings are roughly 20 minutes long meetings where team members can share what they have done during the sprint the sprint review and retrospect is performed. The next sprint is also planned during this meeting. Sprint meetings are held remotely on Teams.
+Sprints in this project are 1 week long. The project team will have a weekly sprint meeting on Tuesdays. Sprint meetings are roughly 20 minutes long meetings where team members can share what they have done during the sprint. The next sprint is also planned during this meeting. Sprint meetings are held remotely on Teams.
 
 Project management is done using Github Projects.  
 
