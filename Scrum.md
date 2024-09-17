@@ -1,7 +1,16 @@
 ## Scrum practices
 Sprints in this project are 1 week long. The project team will have a weekly sprint meeting on Tuesdays. Sprint meetings are roughly 20 minutes long meetings where team members can share what they have done during the sprint. The next sprint is also planned during this meeting. Sprint meetings are held remotely on Teams.
 
-Project management is done using Github Projects.  
+Project management is done using Github Projects. 
+
+## Rules to follow
+
+* DON'T PUSH TO MAIN!!
+* Do not spend the entire sprint struggling. Ask for help quickly.
+* Be ready to present your work during sprint meetings.
+* write modular and understandable code.
+* Comment your code.
+
 ## Roles
 
 Project manager for this project is Eero Savukoski.
