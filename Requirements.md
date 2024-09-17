@@ -21,7 +21,7 @@ Technical requirements (Detailed technical stack description, languages, version
             Websocket v1.0.35
             Docker v27.2.0
         Database
-            Database will be implemented if there is time.
+            MySQL
         Hosting
             Frontend and Backend is hosted on Render.
 Functional requirements
