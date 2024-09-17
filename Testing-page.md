@@ -7,7 +7,7 @@
 * Tools (Postman, etc)
 * Manual test cases
 * * Test Case 1
-* * D* escription
+* * * Description
 * * * Step to perform - Expected result
 * * Test Case X
 * * * Description
