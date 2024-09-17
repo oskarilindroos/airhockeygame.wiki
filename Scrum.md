@@ -2,8 +2,11 @@
 Sprints in this project are 1 week long. The project team will have a weekly sprint meeting on Tuesdays. Sprint meetings are roughly 20 minutes long meetings where team members can share what they have done during the sprint. The next sprint is also planned during this meeting. Sprint meetings are held remotely on Teams.
 
 Project management is done using Github Projects.  
+## Roles
 
 Project manager for this project is Eero Savukoski.
+
+Development team is Janne Salovaara, Oskari Lindroos, Juuso Finne and Vertti Keski-Säntti.
 
 ## Link to the backlog
    * [Backlog](https://github.com/users/oskarilindroos/projects/2/views/1)
