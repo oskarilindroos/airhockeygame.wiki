@@ -8,7 +8,7 @@ Project management is done using Github Projects.
 * DON'T PUSH TO MAIN!!
 * Do not spend the entire sprint struggling. Ask for help quickly.
 * Be ready to present your work during sprint meetings.
-* write modular and understandable code.
+* Write modular and understandable code.
 * Comment your code.
 
 ## Roles
