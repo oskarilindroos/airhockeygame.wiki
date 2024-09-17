@@ -1,15 +1,15 @@
-Testing strategy - when and where and how
-Automated
-Manual
-Regression 
-Smoke
-Acceptance
-Tools (Postman, etc)
-Manual test cases
-Test Case 1
-Description
-Step to perform - Expected result
-Test Case X
-Description
-Step to perform - Expected result
-Test Run Results
+* Testing strategy - when and where and how
+* * Automated
+* * Manual
+* * Regression 
+* * Smoke
+* * Acceptance
+* Tools (Postman, etc)
+* Manual test cases
+* * Test Case 1
+* * D* escription
+* * * Step to perform - Expected result
+* * Test Case X
+* * * Description
+* * * Step to perform - Expected result
+* * Test Run Results
