@@ -8,5 +8,5 @@
 
 ## Database
 
-![image](https://github.com/user-attachments/assets/ef720918-6284-4a55-81d3-e7066fdba321)
+![image](https://github.com/user-attachments/assets/34a40a33-62d6-4f8a-83c1-f478aca25662)
 
