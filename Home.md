@@ -15,7 +15,7 @@ This is a wiki for an air hockey browser multiplayer game made using web sockets
 * DoD (Definition of Done)
    * [Example](https://www.knowledgehut.com/tutorials/scrum-tutorial/definition-of-done)
 * Links to other pages:
-   * Requirements
+   * [Requirements](https://github.com/oskarilindroos/airhockeygame/wiki/Requirements)
    * Scrum
    * Design
    * Testing
