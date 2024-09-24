@@ -16,7 +16,7 @@ This is a wiki for an air hockey browser multiplayer game made using web sockets
    * [Example](https://www.knowledgehut.com/tutorials/scrum-tutorial/definition-of-done)
 * Links to other pages:
    * [Requirements](https://github.com/oskarilindroos/airhockeygame/wiki/Requirements)
-   * Scrum
+   * [Scrum](https://github.com/oskarilindroos/airhockeygame/wiki/Scrum)
    * Design
    * Testing
    * Installation and Maintenance
