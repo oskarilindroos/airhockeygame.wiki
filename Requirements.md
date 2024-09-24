@@ -32,8 +32,10 @@ Possible problems during the project:
 - Player is able to join a game through a link.
 - Player is able to create a game by generating a new link.
 - Game physics need to work properly.
-- When the game ends the final score and the winner is displayed, then the player is given an option to rematch the same opponent or return to main menu.
+- When the game ends the final score and the winner is displayed, then both players are returned to the same game room.
 - Player is not able to move the paddle over the half line or outside the play area.
+- When both players have pressed the ready button the game starts.
+- After both players have pressed the ready button a 3 seconds countdown is shown and the game begins after it.
 - When player creates a game link the player is automatically moved to the game room.
 
 ## Non-functional requirements
