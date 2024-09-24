@@ -6,10 +6,10 @@ User Needs - explain the user needs for this software.
 
 Assumptions and Dependencies - what assumptions are you making that could cause an error in your approach? Is the project reliant on any other factors that could affect the development of the software?
 
-* Possible problems during the project:
-     ** Communication
-     ** Using new unknown technologies
-     ** No previous work experience with the project team.
+Possible problems during the project:
+  ** Communication
+  ** Using new unknown technologies
+  ** No previous work experience with the project team.
 
 
 ## Technical requirements (Detailed technical stack description, languages, versions, etc.) (can be own page)
