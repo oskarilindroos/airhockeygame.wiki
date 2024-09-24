@@ -10,8 +10,8 @@ Assumptions and Dependencies - what assumptions are you making that could cause 
              No previous work experience with the project team.
 
 Technical requirements (Detailed technical stack description, languages, versions, etc.) (can be own page)
-        Frontend
-            TypeScript v5.6
+        * Frontend
+            ** TypeScript v5.6
             HTML latest
             CSS latest
             HTML Canvas latest
