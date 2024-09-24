@@ -19,4 +19,3 @@ This is a wiki for an air hockey browser multiplayer game made using web sockets
    * [Scrum](https://github.com/oskarilindroos/airhockeygame/wiki/Scrum)
    * [Design](https://github.com/oskarilindroos/airhockeygame/wiki/Design)
    * [Testing](https://github.com/oskarilindroos/airhockeygame/wiki/Testing-page)
-   * Installation and Maintenance
