@@ -33,6 +33,7 @@ Possible problems during the project:
 - Player is able to create a game by generating a new link.
 - Game physics need to work properly.
 - When the game ends the final score and the winner is displayed, then the player is given an option to rematch the same opponent or return to main menu.
+- Player is not able to move the paddle over the half line or outside the play area.
 
 ## Non-functional requirements
 
