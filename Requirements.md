@@ -30,12 +30,12 @@ Assumptions and Dependencies - what assumptions are you making that could cause 
 
 ## Functional requirements
 
-     ** Player is able to move the ice hockey puck using a mouse or finger on a touch device.
-     ** Player should be able to win the game by scoring 5 goals before the opponent or by having more points than the opponent when the 5 minute timer runs out.
-     * Player is able to join a game through a link.
-     * Player is able to create a game by generating a new link.
-     * Game physics need to work properly.
-     * When the game ends the final score and the winner is displayed, then the player is given an option to rematch the same opponent or return to main menu.
+* Player is able to move the ice hockey puck using a mouse or finger on a touch device.
+* Player should be able to win the game by scoring 5 goals before the opponent or by having more points than the opponent when the 5 minute timer runs out.
+* Player is able to join a game through a link.
+* Player is able to create a game by generating a new link.
+* Game physics need to work properly.
+* When the game ends the final score and the winner is displayed, then the player is given an option to rematch the same opponent or return to main menu.
         
 ## Non-functional requirements
      * Game loads fast on browser.
