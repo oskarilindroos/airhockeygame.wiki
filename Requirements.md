@@ -14,19 +14,19 @@ Possible problems during the project:
 
 ## Technical requirements (Detailed technical stack description, languages, versions, etc.) (can be own page)
 * Frontend
-* * TypeScript v5.6
-* * HTML latest
-* * CSS latest
-* * HTML Canvas latest
+  * TypeScript v5.6
+  * HTML latest
+  * CSS latest
+  * HTML Canvas latest
 * Backend
-* * TypeScript v5.6
-* * Node.js v20.17.0
-* * Websocket v1.0.35
-* * Docker v27.2.0
+  * TypeScript v5.6
+  * Node.js v20.17.0
+  * Websocket v1.0.35
+  * Docker v27.2.0
 * Database
-* * MySQL
+  * MySQL
 * Hosting
-* * Frontend and Backend is hosted on Render.
+  * Frontend and Backend is hosted on Render.
 
 ## Functional requirements
 
