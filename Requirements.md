@@ -38,13 +38,13 @@ Assumptions and Dependencies - what assumptions are you making that could cause 
 * When the game ends the final score and the winner is displayed, then the player is given an option to rematch the same opponent or return to main menu.
         
 ## Non-functional requirements
-     * Game loads fast on browser.
-     * Smooth framerate.
-     * Gameplay is smooth.
-     * Low delay on inputs.
-     * Game should work across different browsers.
-     * Game should work on mobile.
-     * Game should handle large number of simultaneous players.
+* Game loads fast on browser.
+* Smooth framerate.
+* Gameplay is smooth.
+* Low delay on inputs.
+* Game should work across different browsers.
+* Game should work on mobile.
+* Game should handle large number of simultaneous players.
 Interfaces
 
-     The client connects to one backend endpoint to establish a websocket connection.
+The client connects to one backend endpoint to establish a websocket connection.
