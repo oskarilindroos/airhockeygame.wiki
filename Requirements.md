@@ -34,6 +34,7 @@ Possible problems during the project:
 - Game physics need to work properly.
 - When the game ends the final score and the winner is displayed, then the player is given an option to rematch the same opponent or return to main menu.
 - Player is not able to move the paddle over the half line or outside the play area.
+- When player creates a game link the player is automatically moved to the game room.
 
 ## Non-functional requirements
 
