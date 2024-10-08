@@ -6,7 +6,7 @@ The goal of the first sprint is to:
 - A brief introduction to the chosen technology
   - Watch a youtube video about the technologies etc.
 
-## Review 17.9.2024
+## Sprint review 17.9.2024
 
 The first sprint was mainly spent deciding what the project will be and which technologies to use. All of the sprint's goals were met.
 
