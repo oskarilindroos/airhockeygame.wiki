@@ -12,18 +12,20 @@ Possible problems during the project:
 
 - Frontend
   - TypeScript v5.6
+  - Vite v4
   - HTML latest
   - CSS latest
   - HTML Canvas latest
 - Backend
-  - TypeScript v5.6
+  - TypeScript v5.6.2
   - Node.js v20.17.0
-  - Websocket v1.0.35
+  - ws v8.18.0
+  - Express v4.21.0
   - Docker v27.2.0
 - Database
   - MySQL
 - Hosting
-  - Frontend and Backend is hosted on Render.
+  - Frontend and Backend will be hosted on TBD.
 
 ## Functional requirements
 
