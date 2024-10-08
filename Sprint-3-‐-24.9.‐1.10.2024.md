@@ -9,3 +9,5 @@ Documentation to be written:
 - Database schema
 
 ## Sprint review 1.10.
+
+All of the sprint goals were met. The team got to learn the basics of using websockets, typescript and html canvas. We ended up choosing Oskari's demo as the base for the project. 
