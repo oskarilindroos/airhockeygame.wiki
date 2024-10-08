@@ -10,16 +10,16 @@ Possible problems during the project:
 
 ## Technical requirements
 
-- Frontend
-  - TypeScript v5.6
+- Client
+  - TypeScript v5.6.2
   - Vite v4
-  - HTML latest
-  - CSS latest
-  - HTML Canvas latest
-- Backend
+  - HTML5
+  - CSS
+  - HTML Canvas
+- Server
   - TypeScript v5.6.2
   - Node.js v20.17.0
-  - ws v8.18.0
+  - ws (websocket) v8.18.0
   - Express v4.21.0
   - Docker v27.2.0
 - Database
