@@ -1,6 +1,6 @@
 ## Planning
 
-The goals of this sprint for each member of the team are to:
+The goals of this sprint are:
 
 - Refactoring/cleaning the code
 - Implement a CI/CD pipeline
