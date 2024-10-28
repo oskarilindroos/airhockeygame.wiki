@@ -1,14 +1,13 @@
 ## Planning
 
-The goals of this sprint for each member of the team are to:
+The goals of this sprint are:
 
-- Refactoring/cleaning the code
-- Implement a CI/CD pipeline
-- Create main menu for the game
-- Impliment the first version of the game room
-- Netcode an enhance physics
-- Connect database to API
+- Merge Socket.io code with netcoded physics
+- Host the project on a hosting service
+- Merge main menu frontend with the new version of the game
+- Fix CI/CD pipeline
+- Tweak physics
 
-## Sprint review 22.10.
+## Sprint review 29.10.
 
-Sprint went as planned. 
+edit this after the sprint
