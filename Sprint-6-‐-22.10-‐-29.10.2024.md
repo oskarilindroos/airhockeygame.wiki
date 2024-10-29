@@ -12,4 +12,4 @@ The goals of this sprint are:
 
 Everything went according to plan, except these two:
 - We couldn't implement React into this project during this sprint. 
-- Instead of physics tweaking, the developer was researching the physics
+- Instead of tweaking the physics, the developer was researching the physics.
