@@ -2,8 +2,13 @@
 
 The goals of this sprint are:
 
-- temp 1
-- temp 2
+- Implement continous deployment to Oracle
+- Mirror opponent position
+- Implement socring system
+- Change client from TS to React
+- Add time to the game
 
 ## Sprint review 5.11.
+
+Add after sprint.
 
