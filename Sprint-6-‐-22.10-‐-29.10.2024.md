@@ -11,5 +11,5 @@ The goals of this sprint are:
 ## Sprint review 29.10.
 
 Everything went according to plan, except these two:
-- We couldn't impliment React into this project during this sprint. 
+- We couldn't implement React into this project during this sprint. 
 - Instead of physics tweaking, the developer was researching the physics
