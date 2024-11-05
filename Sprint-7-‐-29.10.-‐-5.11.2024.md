@@ -10,5 +10,5 @@ The goals of this sprint are:
 
 ## Sprint review 5.11.
 
-Add after sprint.
+Sprint went mostly as planned. The scoring system was no implemented yet, because the developer thought of a better way to implement it.
 
