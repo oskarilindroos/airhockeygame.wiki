@@ -10,10 +10,12 @@ Since we are developing a game, we decided to conduct all testing manually, as i
 * Test Case X
   * Description
   * Step to perform - Expected result
+* Test Case X
+  * Description
+  * Step to perform - Expected result
 * Test Run Results
 
 
-- Player is able to move the ice hockey puck using a mouse or finger on a touch device.
 - Player should be able to win the game by scoring 5 goals before the opponent or by having more points than the opponent when the 5 minute timer runs out.
 - Player is able to join a game through a link.
 - Player is able to create a game by generating a new link.
