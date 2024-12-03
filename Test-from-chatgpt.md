@@ -24,7 +24,7 @@ Since we are developing a game, we decided to conduct all testing manually, as i
 
 3. **Player joins a game through a link:**
    - **Test Case:** Verify a player can join a game room by clicking a link.  
-     - **Result:** ❌ (Pass)
+     - **Result:** ❌ (Fail)
 
 ---
 
