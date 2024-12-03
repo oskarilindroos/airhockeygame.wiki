@@ -25,7 +25,7 @@ Possible problems during the project:
 - Database
   - MySQL
 - Hosting
-  - Frontend and Backend will be hosted on TBD.
+  - Frontend and Backend will be hosted on Oracle Cloud as Docker containers.
 
 ## Functional requirements
 
