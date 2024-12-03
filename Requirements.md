@@ -49,6 +49,3 @@ Possible problems during the project:
 - Game should work across different browsers.
 - Game should work on mobile.
 - Game should handle large number of simultaneous players.
-  Interfaces
-
-The client connects to one backend endpoint to establish a websocket connection.
