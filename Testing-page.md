@@ -13,6 +13,27 @@ Since we are developing a game, we decided to conduct all testing manually, as i
 * Test Case X
   * Description
   * Step to perform - Expected result
+* Test Case X
+  * Description
+  * Step to perform - Expected result
+* Test Case X
+  * Description
+  * Step to perform - Expected result
+* Test Case X
+  * Description
+  * Step to perform - Expected result
+* Test Case X
+  * Description
+  * Step to perform - Expected result
+* Test Case X
+  * Description
+  * Step to perform - Expected result
+* Test Case X
+  * Description
+  * Step to perform - Expected result
+* Test Case X
+  * Description
+  * Step to perform - Expected result
 * Test Run Results
 
 
